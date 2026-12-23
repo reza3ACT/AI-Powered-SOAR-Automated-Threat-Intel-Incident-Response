@@ -29,6 +29,15 @@ Sistem ini beroperasi dalam 5 fase otomatis:
    * Menambahkan komentar detail teknis dari AI.
    * Mengirimkan Notifikasi Eskalasi Kritis ke grup Telegram SOC.
 
+## ⚙️ Setup Singkat
+1. Import `Working_Automations_Redacted.json` ke **n8n**.
+2. Konfigurasi kredensial pada placeholder `<use your own>`:
+   * **Webhook (`Header Auth`):** tambahkan header autentikasi untuk endpoint `POST /wazuh-malware`.
+   * **VirusTotal API v3** (`Multiple Headers Auth`) & **AlienVault OTX** (`Multiple Headers Auth`).
+   * **Google Gemini API** (model di-pin ke `models/gemini-2.5-flash`).
+   * **TheHive 5 API** & **Telegram Bot API** (ganti `chatId`).
+3. Aktifkan workflow setelah kredensial terhubung.
+
 ## 🚀 Nilai Bisnis (Business Value)
 * **Efisiensi:** Mengotomatisasi 90% proses analisis awal (Tier 1/Tier 2).
 * **Akurasi:** Mengurangi insiden *False Positive* yang masuk ke *dashboard* utama.
